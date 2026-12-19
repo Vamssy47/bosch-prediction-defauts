@@ -1,6 +1,6 @@
 # Prédiction des pièces défectueuses sur une ligne de production (Bosch)
 
-Projet de session du cours **8INF700 – Forage de données** (UQAC, automne 2026).
+Projet de session du cours **8INF700 Forage de données** (UQAC, automne 2026).
 
 Le jeu de données [Bosch Production Line Performance](https://www.kaggle.com/c/bosch-production-line-performance) décrit
 **1 183 747 pièces** et plus de **4 000 variables** mesurées le long de 4 lignes et 52 stations. Seulement **0,58 %** des
