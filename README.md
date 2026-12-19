@@ -6,21 +6,18 @@ Le jeu de données [Bosch Production Line Performance](https://www.kaggle.com/c/
 **1 183 747 pièces** et plus de **4 000 variables** mesurées le long de 4 lignes et 52 stations. Seulement **0,58 %** des
 pièces sont défectueuses. L'objectif : repérer les pièces à risque et comprendre où et quand les défauts apparaissent.
 
-Le projet suit la démarche **CRISP-DM** et utilise **PySpark** pour traiter tout le jeu de données sur un ordinateur
-portable (7,6 Go de mémoire).
-
-![Application interactive – vue d'ensemble](images/app_vue_ensemble.png)
+Le projet suit la démarche **CRISP-DM** et utilise **PySpark** pour traiter tout le jeu de données.
 
 ## Ce que fait le projet
 
-1. **Big Data** – conversion des fichiers CSV (7,2 Go) au format Parquet (environ 1,2 Go) avec Spark.
-2. **Exploration** – taux de défauts par station, par parcours et par période de production.
-3. **Préparation** – reconstruction du parcours et du temps de passage de chaque pièce ; 4 266 colonnes ramenées à 827
+1. **Big Data**:conversion des fichiers CSV (7,2 Go) au format Parquet (environ 1,2 Go) avec Spark.
+2. **Exploration**:taux de défauts par station, par parcours et par période de production.
+3. **Préparation**:reconstruction du parcours et du temps de passage de chaque pièce ; 4 266 colonnes ramenées à 827
    variables, puis à 150.
-4. **Modélisation** – régression logistique, forêt aléatoire et GBT (Spark MLlib), avec gestion du déséquilibre
+4. **Modélisation**:régression logistique, forêt aléatoire et GBT (Spark MLlib), avec gestion du déséquilibre
    (sous-échantillonnage) et réglage du seuil de décision.
-5. **Méthodes non supervisées** – K-means (familles de parcours) et FP-Growth (combinaisons de stations à risque).
-6. **Visualisation** – tableau de bord Power BI et application web interactive (Streamlit).
+5. **Méthodes non supervisées**: K-means (familles de parcours) et FP-Growth (combinaisons de stations à risque).
+6. **Visualisation** :tableau de bord Power BI et application web interactive (Streamlit).
 
 ## Principaux résultats
 
