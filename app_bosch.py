@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Application interactive – Prédiction des pièces défectueuses (données Bosch)
-8INF700 – Forage de données – UQAC – Diabate Vamoussa
+8INF700 Forage de données  UQAC Diabate Vamoussa
 
 Lancement :  streamlit run app_bosch.py
 Les fichiers CSV exportés par les carnets doivent se trouver dans un dossier
