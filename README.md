@@ -10,14 +10,14 @@ Le projet suit la démarche **CRISP-DM** et utilise **PySpark** pour traiter tou
 
 ## Ce que fait le projet
 
-1. **Big Data**:conversion des fichiers CSV (7,2 Go) au format Parquet (environ 1,2 Go) avec Spark.
-2. **Exploration**:taux de défauts par station, par parcours et par période de production.
-3. **Préparation**:reconstruction du parcours et du temps de passage de chaque pièce ; 4 266 colonnes ramenées à 827
+1. **Big Data** : conversion des fichiers CSV (7,2 Go) au format Parquet (environ 1,2 Go) avec Spark.
+2. **Exploration** : taux de défauts par station, par parcours et par période de production.
+3. **Préparation** : reconstruction du parcours et du temps de passage de chaque pièce ; 4 266 colonnes ramenées à 827
    variables, puis à 150.
-4. **Modélisation**:régression logistique, forêt aléatoire et GBT (Spark MLlib), avec gestion du déséquilibre
+4. **Modélisation** : régression logistique, forêt aléatoire et GBT (Spark MLlib), avec gestion du déséquilibre
    (sous-échantillonnage) et réglage du seuil de décision.
-5. **Méthodes non supervisées**: K-means (familles de parcours) et FP-Growth (combinaisons de stations à risque).
-6. **Visualisation** :tableau de bord Power BI et application web interactive (Streamlit).
+5. **Méthodes non supervisées** : K-means (familles de parcours) et FP-Growth (combinaisons de stations à risque).
+6. **Visualisation** : tableau de bord Power BI et application web interactive (Streamlit).
 
 ## Principaux résultats
 
@@ -71,8 +71,6 @@ streamlit run app_bosch.py
 Elle s'ouvre dans le navigateur (http://localhost:8501) et propose cinq pages : vue d'ensemble, stations, parcours à
 risque, modèle et seuil d'alerte, recherche d'une pièce.
 
-![Application interactive – choix du seuil](images/app_modele_seuil.png)
-
 ## Auteur
 
-**Vamoussa Diabate** – baccalauréat en sciences des données et intelligence d'affaires, UQAC.
+**Vamoussa Diabate** baccalauréat en sciences des données et intelligence d'affaires, UQAC.
